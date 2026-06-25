@@ -1,0 +1,5 @@
+PyQt6==6.7.1
+psutil==6.0.0
+py3nvml==0.2.7
+notify2==0.3.1
+requests==2.32.3
